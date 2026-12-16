@@ -243,7 +243,7 @@ ID: 03106300
 Numbers Byte: 4
 Levels number Byte 0	: 03 / 05 / 09
 Set Level Byte 1		: Walk = 06 / 0 = 00 / 1 = 01 / 2 = 0B / 3 = 0C / 4 = 0D / 5 = 02 / 6 = 15 / 7 = 16 / 8 = 17 / 9 = 03
-Byte 2      	        : Bit 0: Light, Bit 2: Button +, Bit 5 Button -
+Byte 2      	        : Bit 0: Light, Bit 1: Button +, Bit 5 Button -
 Boost mode Byte 3	    : Off = 01 / On = 00 (after two seconds of pressing the power button) (is always 1 with my DPC080 display)
 ```
 
